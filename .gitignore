@@ -179,3 +179,13 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+.DS_Store
+.venv/
+data/raw/
+data/processed/
+models/
+
+results/figures/02_gene_heatmap.png
+results/figures/03_pca_plot.png
+results/pathway_enrichment_all.csv
+results/significant_pathways.csv

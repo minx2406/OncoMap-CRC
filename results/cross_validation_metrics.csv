@@ -1,0 +1,11 @@
+Accuracy,Balanced_Accuracy,Precision,Sensitivity,Specificity,F1,ROC_AUC,Model,Fold
+1.0,1.0,1.0,1.0,1.0,1.0,1.0,Logistic Regression,1
+1.0,1.0,1.0,1.0,1.0,1.0,1.0,Random Forest,1
+0.975,0.975,1.0,0.95,1.0,0.9743589743589743,1.0,Logistic Regression,2
+0.975,0.975,1.0,0.95,1.0,0.9743589743589743,1.0,Random Forest,2
+1.0,1.0,1.0,1.0,1.0,1.0,1.0,Logistic Regression,3
+1.0,1.0,1.0,1.0,1.0,1.0,1.0,Random Forest,3
+1.0,1.0,1.0,1.0,1.0,1.0,1.0,Logistic Regression,4
+1.0,1.0,1.0,1.0,1.0,1.0,1.0,Random Forest,4
+1.0,1.0,1.0,1.0,1.0,1.0,1.0,Logistic Regression,5
+1.0,1.0,1.0,1.0,1.0,1.0,1.0,Random Forest,5

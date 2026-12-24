@@ -1,0 +1,5 @@
+Model,Accuracy,Sensitivity,Specificity,ROC_AUC,Validation
+Logistic Regression,0.9949999999999999,0.99,1.0,1.0,Internal CV
+Random Forest,0.9949999999999999,0.99,1.0,1.0,Internal CV
+Logistic Regression,0.9830508474576272,0.9714285714285714,1.0,1.0,External
+Random Forest,0.9830508474576272,0.9714285714285714,1.0,1.0,External
